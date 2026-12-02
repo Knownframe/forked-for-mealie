@@ -27,7 +27,7 @@ tracking.
 
 ## What Forked does
 
-The current release is 2026.12.0.
+The current release is 2026.12.1.
 
 - **Shopping in step with Mealie.** Link Shopping to one of your Mealie
   shopping lists, free, and changes go both ways, offline too.
@@ -44,8 +44,9 @@ The current release is 2026.12.0.
 - **Share the menu.** Send meals from your plan as a menu card with photos and
   a note, free. A hosted meal's card can also show serving times.
 - **Cook step by step.** One step at a time, with the ingredients each step
-  needs. Timers run on your Lock Screen and in the Dynamic Island, several at
-  once, and the screen stays on while you cook.
+  needs. Tap a time in a recipe's steps to start its timer. Timers run on your
+  Lock Screen and in the Dynamic Island, several at once, and the screen stays
+  on while you cook.
 - **Your plan at a glance.** Home Screen and Lock Screen widgets show what's
   next to cook, your plan, and what's left to buy. Ask Siri what's next or to
   add something to Shopping, and find recipes in Spotlight.

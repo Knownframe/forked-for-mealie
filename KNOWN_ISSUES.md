@@ -55,6 +55,18 @@ unavailable. Forked can't remove that button from Apple's sheet.
 
 ## Cooking
 
+### Voice Control can't tap the times in a recipe's steps
+
+On a recipe page, the underlined times in the steps ("bake 25 minutes") start
+a timer when tapped, but Voice Control's "Show numbers" doesn't give them a
+number, so they can't be tapped by voice. VoiceOver lists each time as an
+action on its step.
+
+- **Affects:** Forked 2026.12.1.
+- **Workaround:** open Start Cooking: each step's "Start … timer" button works
+  with Voice Control.
+- **Fix planned:** 2027.1.
+
 ### A finished timer chimes once and is silent in silent mode
 
 When a step timer ends, your iPhone plays the notification sound once, and

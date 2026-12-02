@@ -10,17 +10,6 @@ add a 👍, or [request it](https://github.com/Knownframe/forked-for-mealie/issu
 Released changes are in the [changelog](CHANGELOG.md), and problems we
 know about are in [known issues](KNOWN_ISSUES.md).
 
-## 2026.12.1: Large libraries and fixes
-
-A follow-up to 2026.12.0, planned for mid-December.
-
-- A large library finishes its first download instead of stopping partway,
-  and Force Full Sync no longer takes an hour on a big library
-- Edit a recipe's tools in the recipe editor
-- Recipe Settings (Public, comments, nutrition, files, Locked) when you create
-  a recipe, not only when you edit one
-- Plan's Hosting tab stays smooth while a sync runs
-
 ## 2027.1: Photo import
 
 - Sync meal plans with Mealie, both ways, free
@@ -37,7 +26,7 @@ A follow-up to 2026.12.0, planned for mid-December.
 - Grams and milliliters on demand (Forked Pro)
 - Saved filters (Forked Pro)
 - Share a recipe as a link
-- Tap a time in a step to start a timer
+- Voice Control can tap the times in a recipe's steps
 
 ## 2027.2: Translations and organizing
 

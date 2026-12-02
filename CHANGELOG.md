@@ -4,6 +4,20 @@ Released versions of Forked on the App Store, newest first. Each entry is the
 version's App Store "What's New" text. Planned work is in the
 [roadmap](ROADMAP.md).
 
+## 2026.12.1
+
+Big libraries load fast, and a tap on a step's time starts its timer.
+
+- Large Mealie libraries download recipe details in minutes, not hours, and
+  pick up where they stopped when you come back to the app
+- Force Full Sync downloads again only the recipes that changed
+- Tap a time in a recipe's steps, like "5 minutes", to start a timer
+- Edit a recipe's tools in the editor
+- New recipes start with your household's recipe settings
+- A recipe deleted in Mealie no longer holds back cooked marks or recipe pages
+- Undo Reroll keeps a cooked meal cooked, and Hosting stays smooth during a
+  sync
+
 ## 2026.12.0
 
 Shopping stays in step with Mealie, and Forked comes to iPad.
