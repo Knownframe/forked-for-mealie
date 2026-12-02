@@ -101,6 +101,7 @@ nothing.
 - Editing, adding, and deleting recipes, replacing photos, favorites, ratings,
   Last Made, and Shopping sync need **Mealie 3.21 or later**. On older
   servers, Forked reads your library but doesn't change it.
+- Last tested with **Mealie 3.32** (December 2026).
 - Sign in with your Mealie username and password (Forked creates an API token
   for itself and never stores the password), or paste an API token.
 
