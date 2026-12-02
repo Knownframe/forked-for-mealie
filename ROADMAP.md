@@ -10,21 +10,6 @@ add a 👍, or [request it](https://github.com/Knownframe/forked-for-mealie/issu
 Released changes are in the [changelog](CHANGELOG.md), and problems we
 know about are in [known issues](KNOWN_ISSUES.md).
 
-## 2026.12: What people asked for
-
-Waiting for App Review. Details will be in the [changelog](CHANGELOG.md) when
-it's out.
-
-- Separate home and away server addresses
-- Cookbooks: put recipes in folders, or let a smart cookbook fill itself from
-  Library filters. Cookbooks stay linked to Mealie's cookbooks
-- Sync Shopping with a Mealie shopping list, both ways, free
-- Mark a meal cooked with a comment and photo on the Mealie timeline
-- iPad layouts, and layouts for foldable iPhones
-- Cooking timers that ring like the Clock app's until you stop them, even in
-  silent mode (iOS 26)
-- Fixes from the [known issues](KNOWN_ISSUES.md)
-
 ## 2026.12.1: Large libraries and fixes
 
 A follow-up to 2026.12.0, planned for mid-December.
@@ -92,6 +77,6 @@ No release yet.
 
 ## Questions
 
-- **Android?** Not today. Forked is an iPhone app, with iPad in 2026.12.
+- **Android?** Not today. Forked is an iPhone and iPad app.
 - **Other recipe servers?** Mealie today. Tandoor is planned for later. Request
   others as a feature so the 👍 count shows demand.

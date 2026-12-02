@@ -7,8 +7,8 @@
 [issue tracker](https://github.com/Knownframe/forked-for-mealie/issues). The
 app's code is not here.
 
-Forked ("Forked for Mealie" on the App Store) is an iPhone app for your
-self-hosted [Mealie](https://mealie.io) recipe library. Browse and edit
+Forked ("Forked for Mealie" on the App Store) is an iPhone and iPad app for
+your self-hosted [Mealie](https://mealie.io) recipe library. Browse and edit
 recipes, decide what to cook, plan the week, and shop from one list. Your
 recipes stay on your own server. There is no Forked account, no ads, and no
 tracking.
@@ -27,7 +27,16 @@ tracking.
 
 ## What Forked does
 
-The current release is 2026.11.0.
+The current release is 2026.12.0.
+
+- **Shopping in step with Mealie.** Link Shopping to one of your Mealie
+  shopping lists, free, and changes go both ways, offline too.
+- **Cookbooks.** Put recipes in folders, or make smart cookbooks that fill
+  themselves from tags, categories, ingredients, cook time, or title words.
+- **Save from Safari.** Share a recipe page to Forked, check it, and save it
+  to Mealie. Bulk Import takes many links at once.
+- **Made for iPad.** Two-column recipes, a Plan sidebar, keyboard shortcuts,
+  and drag and drop.
 
 - **Host a meal (Forked Pro).** Plan a big meal for a date and your guests,
   scale every dish, and follow a timeline that works back from serving.
@@ -56,7 +65,9 @@ The current release is 2026.11.0.
   Shopping list. Matching quantities combine, items sort by store section, and
   you can share the list.
 - **Import from a link.** Bring in a recipe from almost any cooking website
-  and check it before it's saved to Mealie.
+  and check it before it's saved to Mealie. Ingredients link to the foods and
+  units already in your library, and Forked adds a food only when you choose
+  to.
 - **Chef Profiles.** Record allergies, diets such as vegan, halal, and
   gluten-free, and the ingredients you love or avoid. Filtering is based on
   ingredient names and tags and cannot guarantee allergen safety: always check
@@ -73,21 +84,22 @@ The current release is 2026.11.0.
 
 Browsing, editing, Quick Picks, meal plans, Shopping, and cooking are free.
 Forked Pro is a one-time purchase, shareable with Family Sharing. It adds
-Households (share a meal plan and shopping list with up to four people through
-iCloud, and choose which of their changes notify you; joining is free), Host a Meal and Cook Together, Plan History, Use
-This Plan Again, Reuse Ingredients, and Avoid Recent Meals. Sharing a menu
-card is free. There are no subscriptions. Optional tips unlock
+Plan History, Use This Plan Again, Reuse Ingredients, Avoid Recent Meals, Host
+a Meal, and Cook Together. Pro also includes Households: share a meal plan and
+shopping list with up to four people through iCloud, and choose which of their
+changes notify you; joining is free. Sharing a menu card and syncing Shopping
+with Mealie are free. There are no subscriptions. Optional tips unlock
 nothing.
 
 ## Requirements and compatibility
 
-- An iPhone with iOS 17 or later.
+- An iPhone or iPad with iOS 17 or iPadOS 17 or later.
 - A self-hosted Mealie server, served at the root of a hostname or IP address
   (with an optional port). Mealie under a path such as
   `https://example.com/mealie` is not supported.
 - Editing, adding, and deleting recipes, replacing photos, favorites, ratings,
-  and Last Made need **Mealie 3.21 or later**. On older servers, Forked reads
-  your library but doesn't change it.
+  Last Made, and Shopping sync need **Mealie 3.21 or later**. On older
+  servers, Forked reads your library but doesn't change it.
 - Sign in with your Mealie username and password (Forked creates an API token
   for itself and never stores the password), or paste an API token.
 
@@ -97,6 +109,9 @@ nothing.
   your iPhone trusts.
 - **Plain HTTP works only on your own network:** private IP addresses,
   `localhost`, and `.local` names.
+- Add a second address for your server, used only when the first one doesn't
+  answer: for example your home address, and a Tailscale or public one for
+  when you're out.
 - Self-signed and `mkcert` certificates on your own network can be trusted
   under Connection Options.
 - **Sign-in proxies:** behind Cloudflare Access (with a service token) or

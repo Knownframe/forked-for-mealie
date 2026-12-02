@@ -4,6 +4,47 @@ Released versions of Forked on the App Store, newest first. Each entry is the
 version's App Store "What's New" text. Planned work is in the
 [roadmap](ROADMAP.md).
 
+## 2026.12.0
+
+Shopping stays in step with Mealie, and Forked comes to iPad.
+
+- Shopping syncs with one of your Mealie shopping lists, both ways, free. Link
+  it once and changes go both ways, offline too. If an item changed in both
+  places, Mealie's version wins and yours is kept in Sync Conflicts
+- Cookbooks: make folders, or smart cookbooks from tags, categories,
+  ingredients, cook time, or title words, in Library › Cookbooks. A Holidays
+  cookbook is offered through December
+- Save a recipe from Safari: share the page to Forked, check it, and save.
+  Library's + also has Bulk Import for many links at once
+- Made for iPad, with two-column recipes, a Plan sidebar, keyboard shortcuts,
+  and drag and drop
+- Read and write recipe comments. Marking a meal cooked adds it to the
+  recipe's timeline, with an optional note or photo
+- Filters take several tags, categories, and ingredients at once, plus
+  exclusions. Filters and Search are now icons at the top right
+- Ingredients you type link to the foods and units already in your Mealie
+  library. Check Ingredients offers a close match, and Forked adds a food only
+  when you choose to
+- Steps, notes, and descriptions show Markdown, and photos from your Mealie
+  server
+- Add a second server address for when your home one doesn't answer
+- On iOS 26, step timers can ring as alarms until you stop them
+- Duplicate and print recipes, open attached files, and change a recipe's
+  settings
+- Christmas in Quick Picks: your Christmas dishes, drinks, and bakes, from
+  stollen to tourtière, through Christmas Day
+- Pick an app icon, Standard, Autumn, or Winter, in Settings › Appearance ›
+  App Icon
+- Forked Pro: mark a hosted meal's dishes cooked, and find hosted meals in
+  Plan History
+- Big libraries sync several times faster, and Quick Picks and new plans no
+  longer stall
+- Recipes you delete or edit no longer linger out of date in My Picks, Plan,
+  Hosting, or Cookbooks
+
+Editing, importing, and Shopping sync need Mealie 3.21 or later. Everything
+you use today remains free.
+
 ## 2026.11.1
 
 Recipe times are back for Mealie 3.29 and later.
